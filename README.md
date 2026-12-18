@@ -1,6 +1,6 @@
 # Samuell Targino
 
-Desenvolvedor Full Stack em Mossoró, RN. Construo sistemas web completos, do banco de dados à interface, com foco em produto em produção, automação de processos e integração entre sistemas.
+Desenvolvedor Full Stack. Construo sistemas web completos, do banco de dados à interface, com foco em produto em produção, automação de processos e integração entre sistemas.
 
 Trabalho como generalista e já entreguei soluções para áreas variadas, como turismo, jurídico, editorial, agronegócio, educação e gestão de documentos. A maior parte da minha atividade acontece em repositórios privados de clientes e produtos, por isso o gráfico de contribuições do perfil inclui a atividade privada de forma anonimizada.
 
