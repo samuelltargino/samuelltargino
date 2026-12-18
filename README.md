@@ -1,16 +1,23 @@
-## Hi there 👋
+# Samuell Targino
 
-<!--
-**samuelltargino/samuelltargino** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor Full Stack em Mossoró, RN. Construo sistemas web completos, do banco de dados à interface, com foco em produto em produção, automação de processos e integração entre sistemas.
 
-Here are some ideas to get you started:
+Trabalho como generalista e já entreguei soluções para áreas variadas, como turismo, jurídico, editorial, agronegócio, educação e gestão de documentos. A maior parte da minha atividade acontece em repositórios privados de clientes e produtos, por isso o gráfico de contribuições do perfil inclui a atividade privada de forma anonimizada.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Stack
+
+* Front end: React, Next.js, TypeScript e Tailwind CSS
+* Back end: Node.js, NestJS, APIs REST e filas com Redis e BullMQ
+* Dados: PostgreSQL, Prisma e modelagem relacional
+* Infraestrutura e qualidade: AWS, Docker, testes automatizados e integração contínua
+
+## Em destaque
+
+* [Portfólio](https://samuelltargino.github.io): projetos, casos e contato
+* [conciliacao-bancaria](https://github.com/samuelltargino/conciliacao-bancaria): projeto público recente de automação e conferência de dados
+* Conferente de NF-e: próximo projeto público, ainda em fase de ideia
+
+## Contato
+
+* Portfólio: https://samuelltargino.github.io
+* LinkedIn: https://www.linkedin.com/in/samuelltargino/
